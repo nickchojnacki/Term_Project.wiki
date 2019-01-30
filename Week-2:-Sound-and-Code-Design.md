@@ -10,13 +10,13 @@ To take some of my work outside of class, I began creating sounds, including the
 
 Finally, I started to do some research on the coding aspect of the game design. Ironically we are taking a software design program this semester which is teaching us how to layout a program so that it is more flexible, concise, and effective. I have taken the practices from that class to make a architectural structure of the game, listing its requirements, modules, and possible algorithms (pseudo code) it will contain (as seen in figure 4).
 
-[FIGURE 1: Ambient environment](https://drive.google.com/open?id=1E5q1JblHaT8EYYJWEfnUKksaoITk00jS)
+[FIGURE 1: Fl Studio Project]https://drive.google.com/open?id=19709A0Pf9Pnf5i-vjqlQmm32gD_8lgzt)
 
-[FIGURE 2: Brainstorming of Settings](https://drive.google.com/open?id=1WjBMTZnBMIff9NOMbkSEQg85BBAZ6Kpj)
+[FIGURE 2: Clue Sound effect](https://drive.google.com/open?id=1lpZv36aNnbmVjNQnRfQG1Tz1aleHlkYy)
 
-[FIGURE 3: Sketch of house layout](https://drive.google.com/open?id=1qSmlg9BG2qF6fAysvvZVekxOsmXWkIRc)
+[FIGURE 3: Ambient environment](https://drive.google.com/open?id=1E5q1JblHaT8EYYJWEfnUKksaoITk00jS)
 
-[FIGURE 4: User Interaction Specifics](https://drive.google.com/open?id=1tN2phy0uKMvLVnLXZKQaaxq5K0W6rE6a)
+[FIGURE 4: Rough Software Design](https://drive.google.com/open?id=1g_xfm95fylZ0l5yKSr2HcOMszxMfdzMJ)
 
 
 
@@ -33,6 +33,6 @@ Although most of the work this week was dispersed as individual work, and collab
 * 50 Minutes: Assigning Issues and Contributors
 * 1 Hour: Researching possible game titles
 * 3 Hours: Creating sounds
-* 1 Hour: Creating a software design
+* 30 Minutes: Creating a software design
 
-   Total: 5 Hours & 50 Minutes
+   Total: 5 Hours & 20 Minutes
