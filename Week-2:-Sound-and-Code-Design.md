@@ -10,7 +10,7 @@ To take some of my work outside of class, I began creating sounds, including the
 
 Finally, I started to do some research on the coding aspect of the game design. Ironically we are taking a software design program this semester which is teaching us how to layout a program so that it is more flexible, concise, and effective. I have taken the practices from that class to make a architectural structure of the game, listing its requirements, modules, and possible algorithms (pseudo code) it will contain (as seen in figure 4).
 
-[FIGURE 1: Fl Studio Project]https://drive.google.com/open?id=19709A0Pf9Pnf5i-vjqlQmm32gD_8lgzt)
+[FIGURE 1: Fl Studio Project](https://drive.google.com/open?id=19709A0Pf9Pnf5i-vjqlQmm32gD_8lgzt)
 
 [FIGURE 2: Clue Sound effect](https://drive.google.com/open?id=1lpZv36aNnbmVjNQnRfQG1Tz1aleHlkYy)
 
